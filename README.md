@@ -2,7 +2,5 @@
 
 IP TV for Sri Lanka
 
-## Hiru TV
-
-https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
-https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
+Link:
+https://raw.githubusercontent.com/Bimsara-Janakantha/IPTV_LK/main/peotv.m3u
