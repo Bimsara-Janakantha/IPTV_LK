@@ -1,23 +1,34 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://rupavahini.lk/wp-content/uploads/2026/02/imgi_2_logo-main.png" tvg-id="Rupavahini.lk@SD",Rupavahini (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/rupavahini/master.m3u8
 #EXTINF:-1 tvg-logo="https://itn.lk/wp-content/uploads/2022/03/ITN-Logo.svg" tvg-id="ITN.lk@SD",ITN (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 #EXTINF:-1 tvg-logo="https://www.hirutv.lk/assets/images/logo.png" tvg-id="HiruTV.lk@SD",Hiru TV (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/hiru/stream_0/index.m3u8
 #EXTINF:-1 tvg-logo="https://derana.lk/storage/uploads/imgs/header/1/20240614084224.gif" tvg-id="TVDerana.lk@SD",TV Derana (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/derana/master.m3u8
 #EXTINF:-1 tvg-logo="https://sirasatv.lk/assets/Sirasa_TV_Logo.png" tvg-id="SirasaTV.lk@SD",Sirasa TV (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
 #EXTINF:-1 tvg-logo="https://www.swarnavahini.lk/uploads/logo.png" tvg-id="Swarnavahini.lk@SD",Swarnavahini (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 #EXTINF:-1 tvg-logo="https://siyathatv.lk/siyatha-tv-logo.png" tvg-id="SiyathaTV.lk@SD",Siyatha TV (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/siyatha/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY09ltHk2qlvjS-bNSvJXmV2J-xqdRK9qxQbuwfrQQFQ&s=10" tvg-id="TNLTV.lk@SD",TNL TV (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo7eUtQbAIEjBWUOVYOxZfcUQyV718p-I5ODG0vtenBg&s=10" tvg-id="Shraddha.lk@SD",Shraddha TV (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/shraddha/master.m3u8
 #EXTINF:-1 tvg-logo="https://shakthitv.lk/images/shakthi-tv-logo.webp" tvg-id="ShakthiTV.lk@SD",Shakthi TV (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/shakthi/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoKOuSXaWE1mpj1C6VoxQvkJmmLoOf0GoED1x7Goxq1Q&s=10" tvg-id="VasanthamTV.lk@SD",Vasantham TV (576p)
+#KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/vasantham/master.m3u8
