@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-logo="https://rupavahini.lk/wp-content/uploads/2026/02/imgi_2_logo-main.png" tvg-id="Rupavahini.lk@SD",Rupavahini (576p)
 #KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/rupavahini/master.m3u8
-#EXTINF:-1 tvg-logo="https://itn.lk/wp-content/uploads/2022/03/ITN-Logo.svg" tvg-id="ITN.lk@SD",ITN (576p)
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyM8LxWINtwh9GTS_7AT_RUumxuzzWfEgQt9oC1P5xLw&s=10" tvg-id="ITN.lk@SD",ITN (576p)
 #KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 #EXTINF:-1 tvg-logo="https://www.hirutv.lk/assets/images/logo.png" tvg-id="HiruTV.lk@SD",Hiru TV (576p)
@@ -26,7 +26,7 @@ https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo7eUtQbAIEjBWUOVYOxZfcUQyV718p-I5ODG0vtenBg&s=10" tvg-id="Shraddha.lk@SD",Shraddha TV (576p)
 #KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/shraddha/master.m3u8
-#EXTINF:-1 tvg-logo="https://shakthitv.lk/images/shakthi-tv-logo.webp" tvg-id="ShakthiTV.lk@SD",Shakthi TV (576p)
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSurmsw8cZPkICHw-u4CGLHSN_80Ix5cbWCkhfX7HJZSg&s=10" tvg-id="ShakthiTV.lk@SD",Shakthi TV (576p)
 #KODIPROP:inputstream=inputstream.adaptive
 https://str001.peotv.lk/ndrm/live/shakthi/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoKOuSXaWE1mpj1C6VoxQvkJmmLoOf0GoED1x7Goxq1Q&s=10" tvg-id="VasanthamTV.lk@SD",Vasantham TV (576p)
